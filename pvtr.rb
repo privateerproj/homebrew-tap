@@ -7,14 +7,14 @@ class Pvtr < Formula
   license "Apache-2.0"
 
   if OS.mac?
-    url "https://github.com/privateerproj/pvtr/releases/download/v0.27.1/pvtr_Darwin_all.tar.gz"
-    sha256 "878e0de263f0bcd7bc3f1855faee8f6c0cc89fd0da4416a7e776534bf61e6f8e"
+    url "https://github.com/privateerproj/pvtr/releases/download/v0.27.2/pvtr_Darwin_all.tar.gz"
+    sha256 "126c4c843ef4110060017d57e21a8d41c7ed34a379ad886e7da1be4fb22d88d5"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/privateerproj/pvtr/releases/download/v0.27.1/pvtr_Linux_x86_64.tar.gz"
-    sha256 "186e02090e49d5130a2ed6a97d0aa0250849821439c8ac924309fe30acf4acfb"
+    url "https://github.com/privateerproj/pvtr/releases/download/v0.27.2/pvtr_Linux_x86_64.tar.gz"
+    sha256 "ec4b920a89e0284c35c5bf671a0f979b287a9dc279bff569e3166a51bef14237"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/privateerproj/pvtr/releases/download/v0.27.1/pvtr_Linux_arm64.tar.gz"
-    sha256 "76e3a7643b5ecf48d5190bf853ad23705e5d4a6a2fd54cf7d14a2cb35a1b8c32"
+    url "https://github.com/privateerproj/pvtr/releases/download/v0.27.2/pvtr_Linux_arm64.tar.gz"
+    sha256 "4b811d6d9b15273082ce9bebcd5a055dc2ac80ac2ae94faa1d03307b53ef88af"
   end
 
   link_overwrite "bin/privateer"
